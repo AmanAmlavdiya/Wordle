@@ -1,4 +1,4 @@
-# Wordle source code.
+//Wordle source code.
 
 #include <iostream>
 #include <string>
