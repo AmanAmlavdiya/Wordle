@@ -11,7 +11,6 @@ using namespace std;
 const int WORD_LENGTH = 5;
 const int MAX_ATTEMPTS = 6;
 
-// Function to convert word to uppercase
 string toUpperCase(string word)
 {
     for (int i = 0; i < word.length(); i++)
@@ -22,7 +21,6 @@ string toUpperCase(string word)
     return word;
 }
 
-// Function to display feedback
 void checkWord(string secret, string guess)
 {
     string result(WORD_LENGTH, ' ');
@@ -38,7 +36,6 @@ void checkWord(string secret, string guess)
         }
     }
 
-    // Check correct letters in wrong positions (Yellow)
     for (int i = 0; i < WORD_LENGTH; i++)
     {
         if (result[i] == 'G')
@@ -60,7 +57,7 @@ void checkWord(string secret, string guess)
         }
     }
 
-    // Display result
+
     cout << "\nFeedback: ";
 
     for (int i = 0; i < WORD_LENGTH; i++)
@@ -71,7 +68,6 @@ void checkWord(string secret, string guess)
     cout << endl;
 }
 
-// Main function
 int main()
 {
     srand(time(0));
